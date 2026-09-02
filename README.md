@@ -42,3 +42,30 @@ if temp <30:
     else:
         print("nivel rojo")
 ```
+### sentencia match-case
+esta es una nueva sentencia condicional, similar a los if aninados:
+```python
+vocal:str="a"
+match vocal:
+    case "a":
+        print("es una vocal")
+    case "e":
+        print("es una vocal")
+    case "i":
+        print("es una vocal")
+    case "o":
+        print("es una vocal")
+    case "u":
+        print("es una vocal")
+    case _:
+        print("es una consonante")
+```
+una manera de hacer el codigo mas corto es:
+```python
+vocal:str=input("ingrese una letra: ")
+match vocal:
+    case "a" |"e"|"i"|"o"|"u":
+        print("es una vocal")
+    case _:
+        print("es una consonante")
+```
