@@ -69,3 +69,32 @@ match vocal:
     case _:
         print("es una consonante")
 ```
+## bucles
+### la sentencia while
+es el primer mecanismo que existe en python para repitir instrucciones.
+la semantica tras esta sentencia es :`mientras se cumpla la condicion has algo`.
+```python
+salir:str="N"
+while salir=="N":
+    print("hola que tal")
+    salir=input("deseas salir (S/N): ")
+print("adios")
+```
+se puede cortar la ejecucion de un `while` haciendo el uso de `break`:
+```python
+respuesta_correcta = "python"
+intentos = 0
+
+while intentos < 3:
+    respuesta = input("¿Cuál es el lenguaje de programación que estamos usando? ")
+
+    if respuesta == respuesta_correcta:
+        print("Correcto")
+        break
+    else:
+        intentos += 1
+        print("Incorrecto.")
+
+if intentos == 3:
+    print("Se acabaron tus oportunidades. La respuesta era Python.")
+```
